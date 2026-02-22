@@ -1,0 +1,5 @@
+.venv
+__pycache__
+engine.db
+implementation_plan.md.resolved
+walkthrough.md.resolved

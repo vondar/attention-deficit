@@ -1,0 +1,7 @@
+pandas
+SQLAlchemy
+requests
+matplotlib
+plotly
+seaborn
+scipy
